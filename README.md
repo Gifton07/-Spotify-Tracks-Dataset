@@ -3,7 +3,7 @@
 **Chart types used:** Heatmap, Histogram, Bar Chart, Scatter Plot, Box Plot, Violin Plot 
 **Total:** 6 visualizations across 5+ distinct chart types
 
-| # | Visualization | Chart Type | Why This Chart Type |
+|   | Visualization | Chart Type | Why This Chart Type |
 |---|---|---|---|
 | 1 | Correlation between audio features & popularity | Heatmap | Best for showing many pairwise relationships at once |
 | 2 | Distribution of popularity | Histogram + KDE | Best for showing the shape/skew of a single numeric variable |
