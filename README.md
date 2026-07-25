@@ -15,42 +15,42 @@
 ---
 
 ### 1. Correlation Heatmap
-![heatmap](images/1_heatmap.png)
+![heatmap](images/Screenshot(209).png)
 
 **Insight:** Energy and loudness are strongly positively correlated, while acousticness moves in the opposite direction of energy. No single audio feature strongly predicts popularity on its own.
 
 ---
 
 ### 2. Popularity Distribution
-![popularity distribution](images/2_popularity_dist.png)
+![popularity distribution](images/Screenshot(210).png)
 
 **Insight:** Popularity is right-skewed — most tracks score low-to-mid, with only a small fraction achieving very high popularity (a "hit song" long-tail pattern).
 
 ---
 
 ### 3. Top 10 Genres by Average Popularity
-![top genres](images/3_top_genres.png)
+![top genres](images/Screenshot(211).png)
 
 **Insight:** Certain genres consistently outperform others in average popularity, suggesting genre is a stronger driver of popularity than individual audio characteristics.
 
 ---
 
 ### 4. Danceability vs Energy
-![scatter](images/4_scatter.png)
+![scatter](images/Screenshot(212).png)
 
 **Insight:** There's a mild positive relationship between danceability and energy. No strong separation is visible between explicit and non-explicit tracks on these two features.
 
 ---
 
 ### 5. Loudness Across Top 5 Genres
-![boxplot](images/5_boxplot.png)
+![boxplot](images/Screenshot(213).png)
 
 **Insight:** Loudness varies noticeably by genre — some genres show tight, consistent distributions while others show wide spread with several outliers.
 
 ---
 
 ### 6. Popularity: Explicit vs Non-Explicit
-![violin](images/6_violin.png)
+![violin](images/Screenshot(214).png)
 
 **Insight:** Explicit tracks show a slightly higher median popularity, but both groups have wide, overlapping distributions — explicit content alone doesn't guarantee a hit.
 
